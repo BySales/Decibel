@@ -1,0 +1,94 @@
+body {
+  background-color: #121212;
+  margin: 0;
+  font-family: 'Urbanist', sans-serif;
+  color: #ffffff;
+}
+
+.cadastro-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.logo {
+  width: 140px;
+  margin-bottom: 2rem;
+}
+
+.titulo {
+  font-size: 1.6rem;
+  margin-bottom: 3rem;
+  font-weight: 700;
+}
+
+.destaque {
+  color: #C41330;
+}
+
+.botoes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 340px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px;
+  border-radius: 50px;
+  font-family: 'Urbanist', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.icone {
+  position: absolute;
+  left: 24px;
+  font-size: 1.4rem;
+}
+
+.principal {
+  background-color: #C41330;
+  color: white;
+}
+
+.principal:hover {
+  background-color: #a00f25;
+}
+
+.secundario {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #444;
+}
+
+.secundario:hover {
+  background-color: #1e1e1e;
+}
+
+.rodape {
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: #eaeaea;
+}
+
+.link-login {
+  color: #C41330;
+  text-decoration: none;
+  font-weight: 700;
+  margin-left: 6px;
+}

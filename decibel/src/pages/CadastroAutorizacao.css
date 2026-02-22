@@ -1,0 +1,55 @@
+.autorizacao-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.titulo-autorizacao {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  max-width: 320px;
+  line-height: 1.3;
+}
+
+.subtitulo-autorizacao {
+  font-size: 0.95rem;
+  color: #cccccc;
+  max-width: 280px;
+  margin-bottom: 3rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+/* Reduzimos a logo para ela ficar pequena no meio do texto */
+.mini-logo-inline {
+  height: 14px;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+/* O círculo que você pediu para a imagem futura */
+.ilustracao-placeholder {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background-color: #1a1a1a;
+  margin-bottom: 4rem;
+}
+
+/* O estilo exato do botão "Eu autorizo" do seu Figma */
+.outline-vermelho {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #C41330;
+}
+
+.outline-vermelho:hover {
+  background-color: #1a0206;
+}

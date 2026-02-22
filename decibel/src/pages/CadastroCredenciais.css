@@ -1,0 +1,135 @@
+.credenciais-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative;
+}
+
+.btn-voltar {
+  position: absolute;
+  top: 25px;
+  left: 20px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-voltar:hover {
+  color: #C41330;
+}
+
+.formulario {
+  width: 100%;
+  max-width: 340px;
+  text-align: left;
+}
+
+.grupo-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.grupo-input label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.grupo-input input[type="text"],
+.grupo-input input[type="email"],
+.grupo-input input[type="tel"],
+.grupo-input input[type="password"] {
+  background-color: transparent;
+  border: 1px solid #333333;
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  font-family: 'Urbanist', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.grupo-input input::placeholder {
+  color: #666666;
+  font-weight: 600;
+}
+
+.grupo-input input:focus {
+  border-color: #C41330;
+}
+
+.input-com-icone {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-com-icone input {
+  width: 100%;
+  padding-right: 50px;
+  box-sizing: border-box;
+}
+
+.btn-olho {
+  position: absolute;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #666666;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.grupo-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.grupo-checkbox label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.grupo-checkbox input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.grupo-checkbox input[type="checkbox"]:checked {
+  background-color: #C41330;
+  border-color: #C41330;
+}
+
+.btn-proximo {
+  width: 100%;
+}
+
+.icone-direita {
+  position: absolute;
+  right: 24px;
+  font-size: 1.4rem;
+}

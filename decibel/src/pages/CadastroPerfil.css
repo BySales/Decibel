@@ -1,0 +1,146 @@
+.perfil-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  color: #ffffff;
+}
+
+.titulo-perfil {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  max-width: 300px;
+}
+
+/* Estilos da Foto de Perfil */
+.foto-wrapper {
+  position: relative;
+  cursor: pointer;
+  margin-bottom: 2.5rem;
+}
+
+.foto-circulo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid transparent;
+  transition: 0.2s;
+}
+
+/* Estilo quando é apenas o placeholder (logo) */
+.foto-circulo.placeholder {
+    padding: 20px;
+    background-color: #1e1e1e;
+    opacity: 0.5;
+}
+
+/* Estilo quando o usuário selecionou uma foto */
+.foto-circulo.com-foto {
+    border-color: #C41330;
+}
+
+.icone-edit {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #1e1e1e;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #121212;
+  font-size: 1rem;
+}
+
+/* Estilos de Gênero */
+.subtitulo-genero {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.botoes-genero-container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 1.5rem;
+}
+
+.btn-genero {
+    width: 80px;
+    height: 80px;
+    background-color: transparent;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-genero:hover {
+    background-color: #1e1e1e;
+}
+
+/* O botão fica vermelho quando selecionado */
+.btn-genero.selecionado {
+    background-color: #C41330;
+    border-color: #C41330;
+}
+
+.btn-link-neutro {
+    background: none;
+    border: none;
+    color: #aaaaaa;
+    font-family: 'Urbanist', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-link-neutro:hover {
+    color: #ffffff;
+}
+
+.disclaimer {
+    font-size: 0.8rem;
+    color: #666666;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* Rodapé com os dois botões */
+.rodape-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 340px;
+}
+
+.icone-direita-btn {
+    margin-left: 10px;
+    font-size: 1.2rem;
+}
+
+.btn.pular {
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 20px;
+}
+
+.btn.proximo {
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 20px;
+}
